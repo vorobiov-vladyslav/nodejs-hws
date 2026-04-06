@@ -1,0 +1,16 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "CLI tool to organize, scan, find duplicates and clean up files",
+  "type": "module",
+  "scripts": {
+    "scan": "node file-organizer.js scan",
+    "duplicates": "node file-organizer.js duplicates",
+    "organize": "node file-organizer.js organize",
+    "cleanup": "node file-organizer.js cleanup",
+    "test": "node --test --test-concurrency 1 test/*.test.js"
+  },
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}
